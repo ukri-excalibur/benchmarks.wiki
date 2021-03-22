@@ -52,10 +52,20 @@ FOMs from the US ECP are provided below.
 | Physical phenomena and associated models                     | Study the decays of K, D and B mesons. Examine both simple single-hadron final states and more complex processes involving multi-hadron final states, decay-induced mixing, long-distance effects and E&M processes.           |
 | Numerical approach, algorithms                               | Use the methods of lattice QCD and a chiral fermion formulation. E&M effects are treated with infinite-volume methods. Linear and bi-linear combinations of composite operators are renormalized non-perturbatively. Requires Lanzcos eigenvectors, deflation, all-2-all propagators, all-mode-averaging, open boundary conditions and Fourier acceleration.            |
 | Simulation details: problem size, complexity, geometry, etc. | The target lattice volume is 963 × 384 with a lattice spacing of a = 0.055 fm. The Wilson gauge action and Mobius DWF would be used.            |
-| Demonstration calculation requirements                       | Monte Carlo evolution for 5 time units of the physical mass, 963 × 384, a = 0.55 fm ensemble. Start with a replicated equilibrated configuration constructed from 162 periodic copies of a 323 × 64 configuration.
-
-Standard suite of measurements on a single configuration.            |
+| Demonstration calculation requirements                       | Monte Carlo evolution for 5 time units of the physical mass, 963 × 384, a = 0.55 fm ensemble. Start with a replicated equilibrated configuration constructed from 162 periodic copies of a 323 × 64 configuration. Standard suite of measurements on a single configuration.            |
 | Resource requirements to run demonstration calculation       | 25% of the full exascale machine for 6 hours for evolution and for 10 hours for measurements.            |
+
+#### Category 2, Example 1: CFD + Combustion (Combustion-Pele)
+
+| Property                                                     | Description |
+| ------------------------------------------------------------ | ----------- |
+| Working group name                                           |             |
+| Problem category                                             | 2    |
+| Physical phenomena and associated models                     | Multiscale CFD with reacting flows in both low-Mach and compressible formulations with DNS+LES turbulence resolution with multispecies chemistry.            |
+| Numerical approach, algorithms                               | Time-explicit and deferred correction strategies in a compressible and projection-based low Mach formulation, respectively. Finite volume spatial discretizations on block-structured AMR grids with embedded boundaries. Hybrid DNS/LES to enable fully resolved (DNS) treatment where turbulence-chemistry interaction occurs and modeled (LES) treatment to reduce resolution requirements in low heat release portions of the flow.            |
+| Simulation details: problem size, complexity, geometry, etc. | Gas-phase simulation of multiple jets (4) interacting in a 14 scale geometry (2.5 cm diameter) derived from a production engine piston bowl with a flat head and centered fuel injector. Multiple pulses including a low-reactivity and high-reactivity fuel capturing cross-mixing and reactions between fuels using ∼30–35 species; 1.5 ms physical simulation time; four levels of hierarchical mesh refinement; finest grid 1.25 μm; realistic environment: >50 bar.            |
+| Demonstration calculation requirements                       | Restart from checkpoint that gives us a realistic development of plume into geometry obtained by running the case with restricted resolution. (two levels of mesh refinement), additional refinement added at restart, for a total of four levels, and run 10–20 time steps to compute a realistic grind time that can be used to estimate the cost of the full time horizon.            |
+| Resource requirements to run demonstration calculation       | Estimate to run 20-time steps is 1.5 hours using the anticipated full system.            |
 
 ### FOM definitions
 
