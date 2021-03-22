@@ -22,6 +22,7 @@ The general process is:
 
 | Property                                                     | Description |
 | ------------------------------------------------------------ | ----------- |
+| Working group name                                           |             |
 | Problem category                                             | (1 or 2)    |
 | Physical phenomena and associated models                     |             |
 | Numerical approach, algorithms                               |             |
@@ -31,9 +32,30 @@ The general process is:
 
 ## Figure of Merit (FOM) definition for Category 1 Challenge Problems
 
+The Figure of Merit (FOM) is a quantitative measure of the performance of the proposed
+Challenge Problem. It is expected that a Challenge Problem should aim to show an increase
+of at least 40x on an exascale system compared to the baseline performance on current
+systems in the region of 25 PFLOP/s. This FOM will differ from problem to problem and 
+should be defined to capture the key performance metric for the use case. Some example
+FOMs from the US ECP are provided below.
+
 ## Examples
 
 ### Challenge Problem definitions
+
+#### Category 1, Example 1: Lattice QCD DWF
+
+| Property                                                     | Description |
+| ------------------------------------------------------------ | ----------- |
+| Working group name                                           |             |
+| Problem category                                             | 1           |
+| Physical phenomena and associated models                     | Study the decays of K, D and B mesons. Examine both simple single-hadron final states and more complex processes involving multi-hadron final states, decay-induced mixing, long-distance effects and E&M processes.           |
+| Numerical approach, algorithms                               | Use the methods of lattice QCD and a chiral fermion formulation. E&M effects are treated with infinite-volume methods. Linear and bi-linear combinations of composite operators are renormalized non-perturbatively. Requires Lanzcos eigenvectors, deflation, all-2-all propagators, all-mode-averaging, open boundary conditions and Fourier acceleration.            |
+| Simulation details: problem size, complexity, geometry, etc. | The target lattice volume is 963 × 384 with a lattice spacing of a = 0.055 fm. The Wilson gauge action and Mobius DWF would be used.            |
+| Demonstration calculation requirements                       | Monte Carlo evolution for 5 time units of the physical mass, 963 × 384, a = 0.55 fm ensemble. Start with a replicated equilibrated configuration constructed from 162 periodic copies of a 323 × 64 configuration.
+
+Standard suite of measurements on a single configuration.            |
+| Resource requirements to run demonstration calculation       | 25% of the full exascale machine for 6 hours for evolution and for 10 hours for measurements.            |
 
 ### FOM definitions
 
