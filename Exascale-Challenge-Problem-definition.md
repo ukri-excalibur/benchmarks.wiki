@@ -20,6 +20,15 @@ The general process is:
 
 ## Challenge Problem definition template
 
+| Property                                                     | Description |
+| ------------------------------------------------------------ | ----------- |
+| Problem category                                             | (1 or 2)    |
+| Physical phenomena and associated models                     |             |
+| Numerical approach, algorithms                               |             |
+| Simulation details: problem size, complexity, geometry, etc. |             |
+| Demonstration calculation requirements                       |             |
+| Resource requirements to run demonstration calculation       |             |
+
 ## Figure of Merit (FOM) definition for Category 1 Challenge Problems
 
 ## Examples
