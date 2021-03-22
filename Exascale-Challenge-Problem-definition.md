@@ -69,3 +69,9 @@ FOMs from the US ECP are provided below.
 
 ### FOM definitions
 
+Example 1: FOM for molecular dynamics (EXAALT)
+
+FOM = (Natom * Ntimesteps) / walltime
+
+
+
