@@ -40,6 +40,8 @@ FOMs from the US ECP are provided below.
 
 ## Examples
 
+Further examples can be found in the [ECP Applications Development Milestone Report](https://www.exascaleproject.org/wp-content/uploads/2020/03/ECP_AD_Milestone-Early-Application-Results_v1.0_20200325_FINAL.pdf)
+
 ### Challenge Problem definitions
 
 ---
