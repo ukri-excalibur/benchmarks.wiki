@@ -69,6 +69,14 @@ Monte Carlo evolution for 5 time units of the physical mass, 963 × 384, a = 0.5
 
 25% of the full exascale machine for 6 hours for evolution and for 10 hours for measurements.
 
+**Figure of Merit:**
+
+The FOM is calculated as the geometric mean of the gauge-generation FOM and the analysis FOM. Each of those FOMs is defined to be
+
+FOM(B_a → F_b) = (t_a(B) * f_a(B) * n_b) / (t_b(F) * f_b(F) * n_a)
+
+where B, F represent the baseline and final system; a, b represent baseline and target problems; and t, f, and n represent the wall time, fraction of the system used (assuming benchmark run is part of a large ensemble), and complexity of the problem (FLOPs).
+
 ---
 
 #### Category 1, Example 2: Deep Learning for cancer treatment
@@ -105,10 +113,7 @@ For each Pilot, it is estimated that each pilot problem will require up to 12 ho
 
 The FOM is the average “rate” of model training to convergence. On a given system, it can be demonstrated that n instances of a pilot model (Pi) can be trained to convergence in a given time t thus producing a rate xi equal to n/t. Models are defined as part of each of the three pilot applications. Because each of the three pilot applications will focus on different deep neural network based models, and because rates are being measured for each pilot model, the total FOM will be the harmonic mean (H) of the rates across the models from the three pilot applications where x is the rate of nth model trained to convergence.
 
-The rate of model training to convergence is model specific, and the time varies accordingly with the number of epochs needed to train the model to convergence. For this reason, the team will need to choose a few numbers of models (ideally one per pilot project), fix the input data and fix the number of epochs associated with each model so that repeated measurements of the FOM can be compared to previous measurements. A weighted harmonic mean (Hw) will be used that considers the number of epochs required to train to convergence for the different models. In cases where computational resources or training to convergence exceeds standard queue policies, and if it may be assumed that the time per epoch is constant, Hw remains a valid choice. The weighted harmonic mean of the rate of model training can be represented as
-
- where Hw is now a weighted harmonic mean, eci is the number of epochs needed to train the ith model to convergence and ei is the number of epochs actually run for the ith model. This assumes that the time per epoch is constant, which holds true for many of the pilot application’s models.
-The CANDLE FOM will be computed using training benchmarks for Pilot1 and Pilot3 models. Integration of benchmarks for Pilot2 models is part of the CANDLE stretch goal.
+The rate of model training to convergence is model specific, and the time varies accordingly with the number of epochs needed to train the model to convergence. For this reason, the team will need to choose a few numbers of models (ideally one per pilot project), fix the input data and fix the number of epochs associated with each model so that repeated measurements of the FOM can be compared to previous measurements. A weighted harmonic mean (Hw) will be used that considers the number of epochs required to train to convergence for the different models. In cases where computational resources or training to convergence exceeds standard queue policies, and if it may be assumed that the time per epoch is constant, Hw remains a valid choice. This assumes that the time per epoch is constant, which holds true for many of the pilot application’s models.
 
 ---
 
