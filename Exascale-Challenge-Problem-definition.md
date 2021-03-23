@@ -27,6 +27,7 @@ The general process is:
 - Simulation details: *Problem size, complexity, geometry, etc.*
 - Demonstration calculation requirements: *Summary of the requirements, e.g. number of timesteps, iterations, starting conditions.*
 - Resource requirements to run demonstration calculation: *Estimated requirements from an exascale system to be able to run the challenge problem (fraction of system, runtime, etc.)*
+- Figure of Merit (FOM): *For Category 1 problems, definition of the FOM (see below).*
 
 ## Figure of Merit (FOM) definition for Category 1 Challenge Problems
 
@@ -69,7 +70,7 @@ Monte Carlo evolution for 5 time units of the physical mass, 963 × 384, a = 0.5
 
 25% of the full exascale machine for 6 hours for evolution and for 10 hours for measurements.
 
-**Figure of Merit:**
+**Figure of Merit (FOM):**
 
 The FOM is calculated as the geometric mean of the gauge-generation FOM and the analysis FOM. Each of those FOMs is defined to be
 
@@ -109,7 +110,7 @@ The computation performed at scale will be standard neural network computations,
 
 For each Pilot, it is estimated that each pilot problem will require up to 12 hours at full system.
 
-**Figure of Merit:**
+**Figure of Merit (FOM):**
 
 The FOM is the average “rate” of model training to convergence. On a given system, it can be demonstrated that n instances of a pilot model (Pi) can be trained to convergence in a given time t thus producing a rate xi equal to n/t. Models are defined as part of each of the three pilot applications. Because each of the three pilot applications will focus on different deep neural network based models, and because rates are being measured for each pilot model, the total FOM will be the harmonic mean (H) of the rates across the models from the three pilot applications where x is the rate of nth model trained to convergence.
 
