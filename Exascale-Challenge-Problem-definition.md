@@ -146,11 +146,36 @@ Estimate to run 20-time steps is 1.5 hours using the anticipated full system.
 
 ---
 
-### FOM definitions
+#### Category 2, Example 2: Mesoporous Silica Nanoparticles (MSN) energetics and dynamics (GAMESS)
 
-Example 1: FOM for molecular dynamics (EXAALT)
+**Problem category:**
 
-FOM = (Natom * Ntimesteps) / walltime
+2
+
+**Physical phenomena and associated models:**
+
+MSN Fragment energetics (reaction rates) and dynamics (diffusion rates) computations with at least 10,000 atoms for the pore + solvent. The go-to level of theory will be EFMO/RI-MP2 with an adequate basis set
+(e.g., 6-31G(d,p)) for the pore + catalyst + gatekeeper. The solvent will be treated either with the same level of theory or with EFP. Final energies will be captured using multi-level EFMO calculations, with either coupled cluster or QMC calculations for the reaction region and RI-MP2 elsewhere.
+
+**Numerical approach, algorithms:**
+
+Configurations can be computed concurrently; each configuration will utilize the EFMO fragmentation approach to spatially parallelize the calculation of underlying quantum-chemistry methods which are typically characterized by dense linear algebra like operations: Hartree-Fock → RI-MP2 → Coupled Cluster / Quantum Monte Carlo
+(QMC).
+
+**Simulation details:**
+
+At least 10,000 atoms, comprising the MSN pore, reactants, and solvents. An estimated one million basis functions.
+
+**Demonstration calculation requirements:**
+
+Demonstrate the ability to complete the science challenge problem by concurrently running a subset (1–10) of atomic configurations concurrently with EFMO-RI-MP2 on the full exascale system.
+
+**Resource requirements to run demonstration calculation:**
+
+Full exascale machine for 2–4 hours for each energy + gradient RI-MP2 calculation.
+
+---
+
 
 
 
